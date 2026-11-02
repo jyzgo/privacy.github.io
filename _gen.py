@@ -167,7 +167,7 @@ def pgs_variant(s, on):
 
 
 def ads_page(name, pkg, pgs=False):
-    date = DATE_PGS if pgs else '12 October 2026' if pkg == 'com.ballcollision.adeve' else '29 October 2026' if pkg == 'com.adevegame.mosaicriders' else DATE_ADS
+    date = DATE_PGS if pgs else '12 October 2026' if pkg == 'com.ballcollision.adeve' else '29 October 2026' if pkg == 'com.adevegame.mosaicriders' else '2 November 2026' if pkg == 'com.adeve.maketennumbermatch' else DATE_ADS
     s = pgs_variant(ADS_SRC, pgs)
     for old, new in [
         ('<title>Privacy Policy — Adevegames</title>', f'<title>Privacy Policy — {name}</title>'),
