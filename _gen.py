@@ -11,7 +11,7 @@ DATE = '1 October 2026'
 DATE_ADS = '8 October 2026'
 DATE_PGS = '25 October 2026'
 # 2026-10-08 起这 6 款安卓首发带 AdMob（minik.json android.ads.provider=admob）
-ADS = {'catcubeaway', 'catnapsudoku', 'catwatersort', 'jaderings', 'arrowdashvane', 'puddingcatblocks', 'ballcollision', 'mosaicriders', 'spelldoku', 'loftyfloors', 'cubeblast3d', 'tenpair', 'wordabout'}
+ADS = {'catcubeaway', 'catnapsudoku', 'catwatersort', 'jaderings', 'arrowdashvane', 'puddingcatblocks', 'ballcollision', 'mosaicriders', 'spelldoku', 'loftyfloors', 'cubeblast3d', 'tenpair', 'wordabout', 'kittytrio'}
 # 接了 Play 游戏服务（PGS v2：登录 + 成就 + 云存档，2026-10-25 Level Up 批）的页保留 index.html 的 <!-- pgs --> 块；
 # 2026-10-25 GamePublish/levelup_todo.md 全部 12 款一次加入（index.html = Solitaire 本身就带）；新游戏接 PGS 时加文件名（不是 slug）。
 # Data safety 同时换 +pgs 档（GamePublish/tools/play_datasafety.py）。
@@ -32,6 +32,7 @@ GAMES = [  # (文件名, 英文名, 包名)
     ('cubeblast3d', 'Cube Blast 3D: Color Shooter', 'com.adeve.cubeblast3d'),  # CubeShooter，首发带激励 + 插屏
     ('tenpair', 'Make Ten: Number Match', 'com.adeve.maketennumbermatch'),
     ('wordabout', 'Wordabout: Travel Word Search', 'com.adeve.wordabout'),
+    ('kittytrio', 'Kitty Trio', 'com.adeve.kittytrio'),  # Tile3，首发只带激励
 ]
 
 TPL = '''<!DOCTYPE html>
@@ -168,7 +169,7 @@ def pgs_variant(s, on):
 
 
 def ads_page(name, pkg, pgs=False):
-    date = DATE_PGS if pgs else '12 October 2026' if pkg == 'com.ballcollision.adeve' else '29 October 2026' if pkg == 'com.adevegame.mosaicriders' else '2 November 2026' if pkg == 'com.adeve.maketennumbermatch' else DATE_ADS
+    date = DATE_PGS if pgs else '12 October 2026' if pkg == 'com.ballcollision.adeve' else '29 October 2026' if pkg == 'com.adevegame.mosaicriders' else '2 November 2026' if pkg in ('com.adeve.maketennumbermatch', 'com.adeve.kittytrio') else DATE_ADS
     s = pgs_variant(ADS_SRC, pgs)
     for old, new in [
         ('<title>Privacy Policy — Adevegames</title>', f'<title>Privacy Policy — {name}</title>'),
