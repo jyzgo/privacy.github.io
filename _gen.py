@@ -34,6 +34,7 @@ GAMES = [  # (文件名, 英文名, 包名)
     ('wordabout', 'Wordabout: Travel Word Search', 'com.adeve.wordabout'),
     ('kittytrio', 'Kitty Trio', 'com.adeve.kittytrio'),  # Tile3，首发只带激励
     ('nightward', 'Night Ward: Ghost TD Offline', 'com.adeve.nightward'),
+    ('purrbellcafe', 'Purrbell Cafe', 'com.adeve.purrbellcafe'),  # CatMerge，首发零采集
 ]
 
 TPL = '''<!DOCTYPE html>
