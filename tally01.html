@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — TALLY-01</title>
+<style>
+  :root { --fg:#1b1d1f; --muted:#5c6470; --bg:#ffffff; --card:#f6f7f9; --line:#e3e6ea; --accent:#ea580c; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --fg:#e8eaed; --muted:#9aa4b2; --bg:#15181b; --card:#1e2226; --line:#2c3238; --accent:#fb923c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 16px 80px; }
+  h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -.01em; }
+  h2 { font-size: 19px; margin: 36px 0 10px; letter-spacing: -.005em; }
+  .meta { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+  p, li { color: var(--fg); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+          padding: 16px 18px; margin: 18px 0; }
+  .card p:first-child { margin-top: 0; }
+  .card p:last-child { margin-bottom: 0; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line);
+           color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Privacy Policy</h1>
+<div class="meta">TALLY-01 Offline Ledger &middot; Adevegames &middot; Effective 18 December 2026</div>
+
+<p>This policy explains how <strong>TALLY-01</strong> (<code>com.adeve.tally01</code>), published by
+<strong>Adevegames</strong> on Google Play, handles your information.</p>
+
+<div class="card">
+<p><strong>The short version.</strong> TALLY-01 is completely offline-first and ad-free. It has no cloud
+servers, no user accounts, no analytics, and no advertising SDKs. We do not collect, transmit, store,
+or share any personal or financial data.</p>
+</div>
+
+<h2>Information we collect</h2>
+<p><strong>None.</strong> TALLY-01 does not collect or transmit any personal data, financial records,
+device identifiers, crash logs, or usage analytics to Adevegames or any third party.</p>
+
+<h2>Data stored on your device</h2>
+<p>All expense and income records, custom categories, quick templates, family group metadata, and
+statistics are saved locally in an SQLite database on your device. Uninstalling the app or clearing
+its storage permanently removes all data.</p>
+
+<h2>Bluetooth and local Wi-Fi permissions</h2>
+<ul>
+  <li><strong>Bluetooth (<code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code>, <code>BLUETOOTH_ADVERTISE</code>):</strong>
+      Used solely when you choose to sync shared family ledger entries directly with a family member's
+      device nearby. Payloads are end-to-end encrypted with your family group key. Location is never
+      accessed (<code>neverForLocation</code>).</li>
+  <li><strong>Local Wi-Fi (<code>NEARBY_WIFI_DEVICES</code>, local LAN sockets):</strong>
+      Used solely on your local private Wi-Fi network when you choose to sync with a family member's
+      device on the same router or start the optional PIN-protected local web server to export or
+      import CSV / Excel spreadsheets from your own computer browser. Connections are restricted strictly
+      to private LAN addresses and never contact external servers.</li>
+</ul>
+
+<h2>Third-party services</h2>
+<p>TALLY-01 contains <strong>no</strong> third-party advertising, analytics, tracking, or cloud SDKs.</p>
+
+<h2>Children's privacy</h2>
+<p>TALLY-01 is a general-audience personal bookkeeping utility not directed at children under 13,
+and collects no data from anyone of any age.</p>
+
+<h2>Contact</h2>
+<p>Questions about this privacy policy can be sent to
+<a href="mailto:adevegame@gmail.com">adevegame@gmail.com</a>.</p>
+
+<footer>
+  <p>TALLY-01 Offline Ledger (<code>com.adeve.tally01</code>) &middot; Adevegames</p>
+</footer>
+
+</div>
+</body>
+</html>
